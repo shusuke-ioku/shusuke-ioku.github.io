@@ -13,27 +13,24 @@ research:
 
   - id: government-reshuffle-paper
     topic: State Development
-    title: "Government Reshuffling: A Bellicist Theory of State Building"
+    title: "War Made State Builders: Foreign Threats and the Realignment of Ruling Coalitions"
     status: Work in progress
     pdf: ""
     abstract: >-
-      Foreign threats are widely understood to foster state building through
-      fiscal and institutional development. I propose a complementary mechanism:
-      threats can reshuffle ruling coalitions in favor of more capable leaders.
-      Facing foreign danger, elites prioritize survival over political agreement
-      and use defense performance to assess potential leaders. I develop a formal
-      model to illustrate the logic. I then test its implications in Tokugawa
-      Japan, in a difference-in-differences design exploiting variation in
-      coastal-defense assignments before Perry's arrival in 1853 and the imperial
-      court's challenge
-      to shogunal foreign policy in 1858. Domains with prior defense duties became
-      4.1 percentage points more likely annually to experience factional conflict
-      after 1858, concentrated in western Japan, chiefly challenges to incumbents;
-      no comparable rise followed
-      Perry's arrival in 1853. These challenges also coincided with national
-      confrontation. Historical evidence links these struggles to the Meiji
-      Restoration's reshuffle of national leadership and modernization under the
-      new government.
+      In classic bellicist statebuilding theory, war favored the long-run survival
+      of stronger states but could hinder state building in the short run by
+      causing political instability. I argue that foreign threats can strengthen
+      states precisely by destabilizing incumbent rule. I develop a formal model
+      in which threats can reshuffle ruling coalitions by shifting support toward
+      militarily capable rivals when incumbents are open to challenge. I test its
+      implications in Tokugawa Japan using difference-in-differences. As Japan
+      divided over foreign policy in 1858–67, the annual risk of coalition
+      conflict rose 5.2 percentage points more in domains where direct foreign
+      threats had prompted defense burdens before 1853 than in other domains.
+      Domains with conflict were an estimated 11.3 percentage points more likely
+      to open military service to commoners by 1867 and reported 35 more standing
+      troops per 10,000 koku of assessed yield around 1870. Case studies follow
+      experienced reformers from coalition struggles into government.
 
   - id: verification-paper
     topic: Cognitive Warfare
