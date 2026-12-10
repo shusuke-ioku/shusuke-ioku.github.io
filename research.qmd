@@ -15,22 +15,22 @@ research:
     topic: State Development
     title: "War Made State Builders: Foreign Threats and the Realignment of Ruling Coalitions"
     status: Work in progress
-    pdf: ""
+    pdf: "files/war_made_state_builders.pdf"
     abstract: >-
-      In classic bellicist statebuilding theory, war favored the long-run survival
-      of stronger states but could hinder state building in the short run by
-      causing political instability. I argue that foreign threats can strengthen
-      states precisely by destabilizing incumbent rule. I develop a formal model
-      in which threats can reshuffle ruling coalitions by shifting support toward
-      militarily capable rivals when incumbents are open to challenge. I test its
-      implications in Tokugawa Japan using difference-in-differences. As Japan
-      divided over foreign policy in 1858–67, the annual risk of coalition
-      conflict rose 5.2 percentage points more in domains where direct foreign
-      threats had prompted defense burdens before 1853 than in other domains.
-      Domains with conflict were an estimated 11.3 percentage points more likely
-      to open military service to commoners by 1867 and reported 35 more standing
-      troops per 10,000 koku of assessed yield around 1870. Case studies follow
-      experienced reformers from coalition struggles into government.
+      Classic bellicist statebuilding theories hold that war favored the survival
+      of stronger states in the long run but hindered state building in the short
+      run by causing domestic instability. I argue that external threats can
+      strengthen states precisely by destabilizing domestic rule; threats foster
+      the emergence of a ruling coalition optimized for military reforms as
+      security becomes politically salient. I develop a formal model to
+      demonstrate this mechanism. I then test its implications in Tokugawa Japan
+      using subnational variation in exposure to external threats. As Japan’s
+      elites divided over foreign policy in 1858–67, the annual risk of coalition
+      conflict rose 5.2 percentage points more in directly exposed domains than in
+      other domains, and domains with coalition conflict were more likely to open
+      military service to commoners and had larger standing armies. Case studies
+      trace how elites newly emerging from coalition struggles helped modernize
+      their domains and build the Meiji state.
 
   - id: verification-paper
     topic: Cognitive Warfare
