@@ -17,20 +17,21 @@ research:
     status: Work in progress
     pdf: "files/war_made_state_builders.pdf"
     abstract: >-
-      Classic bellicist theories hold that war favored the survival of stronger
-      states in the long run while hindering state building in the short run by
-      causing domestic instability. I argue that external threats can strengthen
-      states precisely by destabilizing domestic rule. When defense becomes
-      politically salient, threats can bring to power a coalition better suited
-      to military reform. I test my model’s predictions using a natural
-      experiment in early modern Japan, exploiting variation in exposure to
-      external threats across domains. In 1858–67, as local defense and national
-      military reform became pressing political issues, the annual risk of
-      coalition conflict rose 5.1 percentage points more in directly exposed
-      domains than in others. Domains with coalition conflict were more likely
-      to open military service to commoners and had larger standing armies. Case
-      studies trace how elites who gained power in these struggles helped
-      modernize their domains and build the Meiji state.
+      Classic bellicist theories of state building hold that war favored
+      stronger states in the long run but hindered state building in the short
+      run by causing domestic instability. I argue that external threats can
+      strengthen states precisely by destabilizing domestic rule. As defense
+      becomes politically salient, threats foster a reshuffling of the ruling
+      coalition by giving elites more reason to back leaders they judge better
+      able to organize defense. I formalize this argument and test it using a
+      natural experiment in early modern Japan that exploits subnational
+      variation in threat exposure. After the 1858 treaty dispute raised the
+      salience of national defense, coalition conflict rose more sharply in
+      domains with historical coastal defense duties than in other domains,
+      and domains with coalition conflict were more likely to implement
+      military reforms. Case studies trace how elites who gained power in
+      these conflicts helped modernize their domains and build the Meiji
+      state.
 
   - id: verification-paper
     topic: Cognitive Warfare
