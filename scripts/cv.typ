@@ -98,8 +98,7 @@
 #subsection("Publications")
 
 #paper(
-  [Mass Exit in the Market for Governance],
-  [_International Organization_],
+  [Mass Exit in the Market for Governance, _International Organization_, forthcoming.],
   url: site + "/files/exit_paper.pdf",
 )
 
