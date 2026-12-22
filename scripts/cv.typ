@@ -104,7 +104,7 @@
 )
 
 #paper(
-  [War Made State Builders],
+  [War Made Statebuilders],
   [(Under review)],
   url: site + "/files/war_made_state_builders.pdf",
 )
