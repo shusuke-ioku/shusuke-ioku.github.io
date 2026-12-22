@@ -99,7 +99,7 @@
 
 #paper(
   [Mass Exit in the Market for Governance],
-  [(Accepted at _International Organization_)],
+  [_International Organization_],
   url: site + "/files/exit_paper.pdf",
 )
 
