@@ -1,7 +1,7 @@
 // Build from the portfolio root: typst compile scripts/cv.typ files/shusuke-ioku-cv.pdf
 // Layout follows Motohiro Kumagai's CV; only the typeface differs.
 #set document(title: "Shusuke Ioku — Curriculum Vitae", author: "Shusuke Ioku")
-#set page(paper: "us-letter", margin: (x: 0.95in, y: 0.8in))
+#set page(paper: "us-letter", margin: (x: 0.95in, y: 0.65in))
 #set text(font: "New Computer Modern", size: 10pt)
 #set par(leading: 0.45em, spacing: 0.45em, justify: false)
 
@@ -72,6 +72,15 @@
   "University of Tokyo",
 )
 
+#section("Employment")
+
+#entry(
+  "Visiting Researcher",
+  "Year: From 2026",
+  "Waseda University",
+  "Waseda Institute of Political Economy",
+)
+
 #section("Awards and Honors")
 
 #entry(
@@ -115,8 +124,6 @@
 
 #section("Conference Activity")
 
-#paper([2026: MPSA Annual Conference in Chicago, Japan Conference for Social Scientists at Yale University, APSA Annual Meeting in Philadelphia])
-
 #paper([2025: MPSA Annual Conference in Chicago, JSQPS Summer Conference])
 
 #paper([2024: JSQPS Summer Conference])
@@ -132,9 +139,11 @@
 #section("Teaching Experience")
 
 #entry(
-  "Instructor",
-  "Basic Seminar I (undergraduate), Nagoya City University, 2027 (scheduled)",
-  "Economic and Business Statistics (undergraduate), Nagoya City University, 2027 (scheduled)",
+  "Teaching Assistant",
+  "PSCI 407 (John Duggan), University of Rochester, Fall 2023",
+  "PSCI 288 (Romans Pancs), University of Rochester, Spring 2024",
+  "PSCI/INTR 255: Poverty and Development (Frey), University of Rochester, Fall 2024",
+  "PSCI 288 (Tasos Kalandrakis), University of Rochester, Spring 2025",
 )
 
 #section("Service to Profession")
