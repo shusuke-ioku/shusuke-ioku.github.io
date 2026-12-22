@@ -3,6 +3,7 @@ project:
   output-dir: _site
   resources:
     - .nojekyll
+    - fonts/
 
 website:
   title: "Shusuke Ioku"
@@ -32,4 +33,4 @@ format:
     css: styles.css
     toc: false
     code-copy: true
-    mainfont: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+    mainfont: "Libertinus Serif"

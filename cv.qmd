@@ -43,6 +43,8 @@ title: ""
 </style>
 ```
 
+[Download CV (PDF)](files/shusuke-ioku-cv.pdf){download="shusuke-ioku-cv.pdf"}
+
 ## Education {.cv-first-section}
 
 ::: {.cv-list}
@@ -74,10 +76,6 @@ title: ""
 :::
 :::
 :::
-
-## Publications
-
-See the [paper page](research.qmd) for full list.
 
 ## Awards
 
