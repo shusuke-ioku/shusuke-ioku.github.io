@@ -32,6 +32,15 @@ research:
       with coalition conflict were more likely to implement military
       reforms. Case studies trace how elites who gained power in these
       conflicts helped modernize their domains and build the Meiji state.
+
+  - id: expertise-paper
+    title: "The Political Economy of Expertise"
+    status: Work in progress
+
+  - id: assurance-paper
+    title: "Assurance in Coercive Bargaining"
+    coauthors: "Shuhei Kurizaki"
+    status: Work in progress
 ---
 
 ```{=html}
