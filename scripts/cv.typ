@@ -146,7 +146,7 @@
 
 #block(below: 0.75em)[#text(weight: "bold", size: 10.5pt)[Journal Referee]]
 
-#paper([_International Organization_])
+#paper([_International Organization_ (2026: 1)])
 
 #section("Professional Skills")
 
