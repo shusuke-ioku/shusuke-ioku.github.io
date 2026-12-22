@@ -142,7 +142,7 @@
   "Teaching Assistant",
   "PSCI 407 (John Duggan), University of Rochester, Fall 2023",
   "PSCI 288 (Romans Pancs), University of Rochester, Spring 2024",
-  "PSCI/INTR 255: Poverty and Development (Frey), University of Rochester, Fall 2024",
+  "PSCI/INTR 255: Poverty and Development (Anderson Frey), University of Rochester, Fall 2024",
   "PSCI 288 (Tasos Kalandrakis), University of Rochester, Spring 2025",
 )
 
