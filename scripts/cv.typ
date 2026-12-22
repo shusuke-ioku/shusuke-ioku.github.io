@@ -113,6 +113,22 @@
   [with _Shuhei Kurizaki_],
 )
 
+#section("Conference Activity")
+
+#paper([2026: MPSA Annual Conference in Chicago, Japan Conference for Social Scientists at Yale University, APSA Annual Meeting in Philadelphia])
+
+#paper([2025: MPSA Annual Conference in Chicago, JSQPS Summer Conference])
+
+#paper([2024: JSQPS Summer Conference])
+
+#paper([2021: MPSA Annual Conference in Chicago])
+
+#section("Seminar/Workshop Talks")
+
+#paper([2025: Japan Politics Online Seminar Series (JPOSS)])
+
+#paper([2023: Seminar at the Waseda Institute of Political Economy, Waseda University])
+
 #section("Teaching Experience")
 
 #entry(
@@ -126,3 +142,7 @@
 #block(below: 0.75em)[#text(weight: "bold", size: 10.5pt)[Journal Referee]]
 
 #paper([_International Organization_])
+
+#section("Professional Skills")
+
+Python, R, Stata, QGIS, PostgreSQL
