@@ -111,10 +111,6 @@
 
 #subsection("Selected Work in Progress")
 
-#paper([Verifying Away Collective Knowledge])
-
-#paper([Modern Force and Coercive Backfire])
-
 #paper([The Political Economy of Expertise])
 
 #paper(
