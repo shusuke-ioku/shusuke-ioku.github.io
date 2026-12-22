@@ -13,7 +13,7 @@ research:
 
   - id: government-reshuffle-paper
     topic: State Development
-    title: "War Made State Builders"
+    title: "War Made Statebuilders"
     status: Under review
     pdf: "files/war_made_state_builders.pdf"
     abstract: >-
