@@ -72,14 +72,6 @@
   "University of Tokyo",
 )
 
-#section("Employment")
-
-#entry(
-  "Young Visiting Fellow",
-  "Year: 2019-2021",
-  "The Japan Institute of International Affairs",
-)
-
 #section("Awards and Honors")
 
 #entry(
@@ -128,3 +120,9 @@
   "Basic Seminar I (undergraduate), Nagoya City University, 2027 (scheduled)",
   "Economic and Business Statistics (undergraduate), Nagoya City University, 2027 (scheduled)",
 )
+
+#section("Service to Profession")
+
+#block(below: 0.75em)[#text(weight: "bold", size: 10.5pt)[Journal Referee]]
+
+#paper([_International Organization_])
