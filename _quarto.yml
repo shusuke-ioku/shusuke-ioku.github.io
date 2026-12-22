@@ -20,8 +20,6 @@ website:
         text: Paper
       - href: cv.qmd
         text: CV
-      - href: misc.qmd
-        text: "MORE"
   google-analytics: "G-VDEWLM2ZLS"
 
 filters:
