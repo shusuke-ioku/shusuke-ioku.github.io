@@ -22,7 +22,7 @@
 #let subsection(title) = {
   v(1.8em, weak: true)
   block(above: 0em, below: 0.75em, sticky: true)[
-    #text(weight: "bold", size: 10.5pt, title)
+    #text(weight: "bold", size: 10.5pt, upper(title))
     #v(0.1em)
     #line(length: 100%, stroke: 0.4pt)
   ]
@@ -44,8 +44,8 @@
   #text(weight: "bold", size: 11pt)[Shusuke Ioku] \
   #v(0.35em)
   #text(weight: "bold", size: 10pt)[Curriculum Vitae] \
-  Email - #link("mailto:" + email, email) \
-  Website - #link(site, site)
+  Email — #link("mailto:" + email, email) \
+  Website — #link(site, site)
 ]
 
 #section("Education")
