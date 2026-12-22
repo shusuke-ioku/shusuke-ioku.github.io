@@ -95,13 +95,15 @@
   "Waseda University",
 )
 
-#subsection("Working Papers")
+#subsection("Publications")
 
 #paper(
   [Mass Exit in the Market for Governance],
   [_International Organization_],
   url: site + "/files/exit_paper.pdf",
 )
+
+#subsection("Working Papers")
 
 #paper(
   [War Made Statebuilders],
