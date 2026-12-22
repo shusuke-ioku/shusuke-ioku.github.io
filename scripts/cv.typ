@@ -106,7 +106,7 @@
 
 #paper(
   [War Made Statebuilders],
-  [(Under review)],
+  [_(Under review)_],
   url: site + "/files/war_made_state_builders.pdf",
 )
 
@@ -116,7 +116,7 @@
 
 #paper(
   [Assurance in Coercive Bargaining],
-  [with _Shuhei Kurizaki_],
+  [with Shuhei Kurizaki],
 )
 
 #section("Conference Activity")
