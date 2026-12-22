@@ -18,7 +18,7 @@ website:
     left:
       - href: research.qmd
         text: Paper
-      - href: cv.qmd
+      - href: files/shusuke-ioku-cv.pdf
         text: CV
   google-analytics: "G-VDEWLM2ZLS"
 
