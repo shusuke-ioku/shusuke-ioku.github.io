@@ -1,8 +1,8 @@
 // Build from the portfolio root: typst compile scripts/cv.typ files/shusuke-ioku-cv.pdf
-// Layout follows Motohiro Kumagai's CV; only the typeface differs.
+// Layout follows Motohiro Kumagai's CV; only the typeface differs (Typst default font).
 #set document(title: "Shusuke Ioku — Curriculum Vitae", author: "Shusuke Ioku")
-#set page(paper: "us-letter", margin: (x: 0.95in, y: 0.65in))
-#set text(font: "New Computer Modern", size: 10pt)
+#set page(paper: "us-letter", margin: (x: 1.06in, y: 1in))
+#set text(size: 10pt)
 #set par(leading: 0.45em, spacing: 0.45em, justify: false)
 
 #let site = "https://shusuke-ioku.github.io"
