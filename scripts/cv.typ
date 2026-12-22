@@ -10,7 +10,7 @@
 
 // Major section: bold small caps-style uppercase title with a full-width rule.
 #let section(title) = {
-  v(1.7em, weak: true)
+  v(2.1em, weak: true)
   block(above: 0em, below: 0.75em, sticky: true)[
     #text(weight: "bold", size: 10.5pt, upper(title))
     #v(0.1em)
@@ -20,7 +20,7 @@
 
 // Minor section (Working Papers, etc.): bold, sentence case, thinner rule.
 #let subsection(title) = {
-  v(1.4em, weak: true)
+  v(1.8em, weak: true)
   block(above: 0em, below: 0.75em, sticky: true)[
     #text(weight: "bold", size: 10.5pt, title)
     #v(0.1em)
@@ -29,13 +29,13 @@
 }
 
 // Entry: bold heading followed by plain lines.
-#let entry(head, ..lines) = block(above: 0em, below: 1.15em, breakable: false)[
+#let entry(head, ..lines) = block(above: 0em, below: 1.6em, breakable: false)[
   #text(weight: "bold", head)
   #for l in lines.pos() [ \ #l ]
 ]
 
 // Paper entry: plain text, optional link and status lines.
-#let paper(title, ..lines, url: none) = block(above: 0em, below: 1.0em, breakable: false)[
+#let paper(title, ..lines, url: none) = block(above: 0em, below: 1.35em, breakable: false)[
   #if url != none { link(url, title) } else { title }
   #for l in lines.pos() [ \ #l ]
 ]
@@ -44,8 +44,8 @@
   #text(weight: "bold", size: 11pt)[Shusuke Ioku] \
   #v(0.35em)
   #text(weight: "bold", size: 10pt)[Curriculum Vitae] \
-  Email: #link("mailto:" + email, email) \
-  Website: #link(site, site)
+  Email - #link("mailto:" + email, email) \
+  Website - #link(site, site)
 ]
 
 #section("Education")
