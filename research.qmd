@@ -34,10 +34,12 @@ research:
       conflicts helped modernize their domains and build the Meiji state.
 
   - id: expertise-paper
+    topic: Technology and Politics
     title: "The Political Economy of Expertise"
     status: Work in progress
 
   - id: assurance-paper
+    topic: Interstate Conflict
     title: "Assurance in Coercive Bargaining"
     coauthors: "Shuhei Kurizaki"
     status: Work in progress
