@@ -154,4 +154,4 @@
 
 #section("Professional Skills")
 
-Python, R, Stata, QGIS, PostgreSQL
+Python, R, Stata, Julia, MATLAB, QGIS, PostgreSQL
